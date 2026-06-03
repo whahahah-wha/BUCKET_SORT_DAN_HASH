@@ -1,0 +1,8 @@
+Cara Kompilasi:
+1. Pastikan Anda memiliki compiler g++ (MinGW untuk Windows atau g++ di Linux/Mac)
+2. Buka terminal di folder source_code
+3. Jalankan perintah: make
+4. Jalankan program: ./sorting_searching (Linux/Mac) atau sorting_searching.exe (Windows)
+
+Jika tidak menggunakan make:
+g++ -std=c++11 main.cpp sorting.cpp searching.cpp utilities.cpp -o sorting_searching

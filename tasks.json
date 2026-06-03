@@ -1,0 +1,29 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build C++ Program",
+      "type": "shell",
+      "command": "g++",
+      "args": [
+        "-std=c++11",
+        "-Wall",
+        "main.cpp",
+        "sorting.cpp",
+        "searching.cpp",
+        "utilities.cpp",
+        "-o",
+        "program"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}/source_code"
+      },
+      "problemMatcher": ["$gcc"],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "detail": "Compile all source files in source_code folder."
+    }
+  ]
+}
